@@ -3,7 +3,7 @@
 
   <br/>
 
-**Software Developer · CS Student · Backend & Full-Stack Developer**
+**Software Developer · Backend & Full-Stack Developer**
 
   <p>
   I build backend systems and full-stack products from API and database design to real-time communication, deployment, and the infrastructure required to keep systems reliable.
